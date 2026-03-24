@@ -1,0 +1,10 @@
+.footer{
+    background-color: #1A1A22;
+    color: white;
+    font-size: x-large;
+    font-weight: bold;
+    font-family:Poppins;
+    display:flex;
+    justify-content: center;
+    
+}

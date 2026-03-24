@@ -1,0 +1,108 @@
+Here’s a **complete style guide** for **Axion Devices**, tailored to your brand’s premium, trustworthy, and modern vibe. Everything is designed for web and e-commerce use.
+
+---
+
+## **Axion Devices – Brand Style Guide**
+
+### **1. Brand Colors (Midnight Premium Palette)**
+
+| Color Name      | Hex Code | Usage                                    |
+| --------------- | -------- | ---------------------------------------- |
+| Deep Black      | #0B0B0F  | Backgrounds, text, main hero sections    |
+| Charcoal        | #1A1A22  | Secondary backgrounds, cards, footers    |
+| Electric Blue   | #2F6BFF  | Accent buttons, highlights, hover states |
+| Soft White      | #F5F7FA  | Text, icons, negative space              |
+| Metallic Silver | #C9CCD6  | Borders, subtle details, secondary text  |
+
+**Usage Tip:** Keep backgrounds mostly dark (black/charcoal) with electric blue accents for CTAs and interactive elements to maintain a premium tech feel.
+
+---
+
+### **2. Typography**
+
+| Element               | Font Family   | Weight          | Use Case                     |
+| --------------------- | ------------- | --------------- | ---------------------------- |
+| Headings (H1-H6)      | Space Grotesk | Bold / 700      | Hero section, product titles |
+| Body Text             | Inter         | Regular / 400   | Paragraphs, descriptions     |
+| Buttons / CTAs        | Space Grotesk | Semi-Bold / 600 | Call-to-action buttons       |
+| Captions / Small Text | Inter         | Light / 300     | Reviews, meta info, footers  |
+
+**Usage Tip:** Use generous line-height (1.5–1.8) for body text for readability. Headings should be bold and high-contrast against dark backgrounds.
+
+---
+
+### **3. Buttons & CTAs**
+
+| Button Type   | Background            | Text             | Border / Shadow     | Notes                             |
+| ------------- | --------------------- | ---------------- | ------------------- | --------------------------------- |
+| Primary CTA   | Electric Blue #2F6BFF | White #F5F7FA    | None                | Hover: slightly lighter blue      |
+| Secondary CTA | Charcoal #1A1A22      | White #F5F7FA    | 1px Metallic Silver | Hover: invert background and text |
+| Disabled      | Deep Black #0B0B0F    | Charcoal #1A1A22 | None                | Inactive / unavailable states     |
+
+**Style Tip:** Keep buttons large enough for mobile taps (min 44px height), round corners slightly (6–8px), and use bold, uppercase text for emphasis.
+
+---
+
+### **4. Imagery**
+
+**Hero / Featured Products:**
+
+* Ultra-realistic product shots with reflections
+* Dark/charcoal backgrounds with electric blue accents
+* Sharp focus, slight depth of field
+
+**Lifestyle Images:**
+
+* Young adults using devices in modern, minimal spaces
+* Consistent lighting and color grading
+* Reflect premium quality and aspirational lifestyle
+
+**Trust Images:**
+
+* Packaging, warranty cards, product certificates
+* Clean, minimal, high-res
+
+**Social Proof:**
+
+* User-generated photos or testimonial screenshots
+* Consistent style with branding palette
+
+---
+
+### **5. Iconography**
+
+* Line icons in metallic silver (#C9CCD6) or soft white (#F5F7FA)
+* Minimalistic, geometric, and consistent stroke width
+* Use for features, benefits, and navigation
+
+---
+
+### **6. Layout & Spacing**
+
+* Grid: 12-column responsive layout
+* Margins: 32px–64px outer padding for desktop, 16px–24px on mobile
+* Gutters: 16px–24px between sections and cards
+* Use negative space generously to emphasize premium feel
+
+---
+
+### **7. Tone & Copy Guidelines**
+
+* **Tone:** Confident, aspirational, trustworthy
+* **Voice:** Short, clear sentences. Highlight benefits and reliability
+* **CTA Copy:** Action-oriented, e.g., “Shop Now,” “Discover Premium”
+* Avoid clutter; let visuals and whitespace communicate quality
+
+---
+
+### **8. Brand Logo Usage**
+
+* Full logo: White on dark backgrounds, Electric Blue accent optional
+* Simplified icon: Use for app favicon, social media, or small placements
+* Maintain clear space around logo (at least 1x logo height)
+
+---
+
+If you want, I can **turn this into a visual style guide PDF with swatches, fonts, and buttons rendered**—ready to hand to your web team or designer.
+
+Do you want me to do that next?

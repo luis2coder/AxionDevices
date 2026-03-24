@@ -1,0 +1,9 @@
+.Signin-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    height: 60%;
+    background-color: #2F6BFF;
+    border: 1px solid ;
+}
